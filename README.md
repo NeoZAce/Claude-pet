@@ -36,7 +36,7 @@ Pets communicate through 127.0.0.1:47651 (local machine only). This lets a secon
 
 Start with Windows
 
-Put a shortcut to claude_pet.pyw in the shell:startup folder.
+Put a shortcut to claude_pet(4).pyw in the shell:startup folder.
 
 License
 
